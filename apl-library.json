@@ -2,7 +2,7 @@
   "name": "sqlalchemy_singlestoredb",
   "package": "sqlalchemy_singlestoredb",
   "version": "1.0.0",
-  "title": "مكتبة sqlalchemy_singlestoredb — مكتبة sqlalchemy_singlestoredb للغة APL للغة APL",
+  "title": "مكتبة sqlalchemy_singlestoredb للغة APL",
   "description": "مكتبة sqlalchemy_singlestoredb للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_singlestoredb.",
   "entry": "sqlalchemy_singlestoredb_funcs.py",
   "license": "PSF-2.0",
